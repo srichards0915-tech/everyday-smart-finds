@@ -26,6 +26,15 @@
     .shop { display:inline-block; margin-top:auto; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; padding:10px 14px; border-radius:8px; text-align:center; }
     .shop:hover { filter:brightness(.92); }
     .paid { font-size:.78rem; margin-top:7px !important; }
+
+    .visual{height:142px;border-radius:11px;margin:-2px 0 18px;display:grid;place-items:center;background:linear-gradient(135deg,#edf5f2,#e8eef5);overflow:hidden;position:relative}
+    .visual:before,.visual:after{content:"";position:absolute;border-radius:50%;background:rgba(23,107,91,.08)}
+    .visual:before{width:150px;height:150px;left:-45px;top:-75px}.visual:after{width:110px;height:110px;right:-30px;bottom:-55px}
+    .symbol{position:relative;z-index:1;font-size:3.5rem;line-height:1;color:#176b5b;font-weight:800;filter:drop-shadow(0 5px 3px rgba(20,43,53,.12))}
+    .visual.tools .symbol{letter-spacing:-.12em}.visual.charger .symbol{font-size:3.8rem}.visual.light .symbol{color:#c47b1b}.visual.clean .symbol{color:#4773a5}
+    .card{min-height:390px}.card h2{min-height:2.6em}
+    .visual-label{position:absolute;bottom:9px;right:12px;z-index:1;font-size:.67rem;letter-spacing:.08em;text-transform:uppercase;color:#63717b}
+
     footer { padding:24px 18px; background:#eaf0f1; color:var(--muted); font-size:.9rem; }
     footer p { margin:5px 0; }
   </style>
@@ -35,7 +44,7 @@
     <div class="wrap">
       <div class="brand"><a href="./">Everyday Smart Finds</a></div>
       <h1>Everyday Gadgets Under $25</h1>
-      <p>Useful little upgrades for home, tech, and everyday routines. We look for practical finds that solve an actual problem.</p>
+      <p>Useful little upgrades for home, tech, and everyday routines. We look for practical finds that solve an actual problem. The illustrations below are category artwork, not product photographs.</p>
     </div>
   </header>
   <main class="wrap">
@@ -46,6 +55,11 @@
     <section class="grid" aria-label="Everyday gadget recommendations">
       
       <article class="card">
+        <div class="visual clean" aria-hidden="true"><span class="symbol">✧</span><span class="visual-label">DEVICE CARE</span></div>
+        <div class="visual light" aria-hidden="true"><span class="symbol">✦</span><span class="visual-label">COMPACT LIGHT</span></div>
+        <div class="visual charger" aria-hidden="true"><span class="symbol">▱</span><span class="visual-label">WIRELESS CHARGING</span></div>
+        <div class="visual tools" aria-hidden="true"><span class="symbol">⌁</span><span class="visual-label">PRECISION TOOLS</span></div>
+        <div class="visual plug" aria-hidden="true"><span class="symbol">▣</span><span class="visual-label">SMART PLUG</span></div>
         <p class="eyebrow">Smart home</p>
         <h2>Kasa Smart Plug (2-Pack)</h2>
         <p>A simple way to switch a lamp or other compatible device on and off from your phone or with a schedule. Check the exact model and smart-home compatibility before buying.</p>
