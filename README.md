@@ -1,1 +1,0 @@
-# everyday-smart-finds
